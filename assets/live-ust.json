@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-16T21:52:40.873Z",
- "fetched_at_ct": "Dec 16, 2026, 3:52 PM CT",
+ "fetched_at": "2026-12-16T21:53:21.691Z",
+ "fetched_at_ct": "Dec 16, 2026, 3:53 PM CT",
  "source": "Tradeweb OTC via CNBC public quote feed",
  "url": "https://www.cnbc.com/quotes/US10Y",
  "quotes": {
@@ -50,8 +50,8 @@
    "open": 4.823,
    "high": 4.913,
    "low": 4.819,
-   "time": "2026-12-16T16:51:30.000-0500",
-   "time_label": "4:51 PM EST",
+   "time": "2026-12-16T16:53:10.000-0500",
+   "time_label": "4:53 PM EST",
    "exchange": "Tradeweb",
    "status": "REG_MKT",
    "name": "U.S. 10 Year Treasury"
